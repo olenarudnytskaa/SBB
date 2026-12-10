@@ -63,8 +63,6 @@ class GTFSData:
 
         # Absicherung der Netzwerkanfrage
         ctx = ssl.create_default_context()
-        ctx.check_hostname = False
-        ctx.verify_mode = ssl.CERT_NONE
 
         req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
 

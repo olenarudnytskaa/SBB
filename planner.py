@@ -166,7 +166,7 @@ class JourneyPlanner:
         print("🔗 ANSCHLÜSSE:")
         print(f"🚆 Richtung: {end_name.capitalize()}")
         print(f"🕒 Abfahrt: {route['second_trip']['departure']} | {route['departure_platform']}")
-        print(f"⏳ Umsteigezeit: {wait_time} мин (Min.)")
+        print(f"⏳ Umsteigezeit: {wait_time} Min.")
         print(f"⚠️ Status: {label}")
         print("═" * 60 + "\n")
 
